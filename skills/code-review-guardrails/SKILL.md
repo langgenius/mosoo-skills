@@ -1,6 +1,6 @@
 ---
 name: code-review-guardrails
-description: Review Mosoo changes for project-rule, architecture, type-safety, data-scope, generated-source, observability, dependency, and verification violations. Use before committing, after completing a feature, or when reviewing another agent's diff, especially for API, GraphQL, D1, runtime, auth, UI, or infrastructure changes.
+description: Review mosoo changes for project-rule, architecture, type-safety, data-scope, generated-source, observability, dependency, and verification violations. Use before committing, after completing a feature, or when reviewing another agent's diff, especially for API, GraphQL, D1, runtime, auth, UI, or infrastructure changes.
 ---
 
 # Code Review Guardrails
@@ -23,7 +23,7 @@ current stack:
 - GraphQL Yoga and the repository GraphQL module specs for GraphQL behavior
 - Cloudflare bindings and primitives for Durable Objects, Containers, R2,
   Queues, email, and scheduled work
-- existing Mosoo services, contracts, parsers, and generated clients
+- existing mosoo services, contracts, parsers, and generated clients
 
 Custom code is acceptable when the existing surface does not meet the need.
 Require evidence for the gap and keep the custom boundary small.
@@ -47,7 +47,7 @@ Look for parallel truth sources or manual edits to generated output.
 
 For GraphQL, fix the source and regenerate. For D1 schema changes, follow the
 active repository's append-only migration rules and inspect `just --list`
-before naming a command. Mosoo currently exposes no safe incremental migration
+before naming a command. mosoo currently exposes no safe incremental migration
 generator recipe; do not invent one, and do not use the destructive baseline
 regeneration recipe to evolve an established chain. Require a new reviewed
 migration and report the tooling gap when no safe generator exists.
@@ -127,7 +127,7 @@ boundary.
 - Add focused cross-scope denial coverage for new sensitive access paths.
 
 Do not invent a universal database wrapper or policy mechanism that the current
-Mosoo architecture does not use.
+mosoo architecture does not use.
 
 ## 8. Commit Hygiene
 

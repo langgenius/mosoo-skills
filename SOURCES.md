@@ -53,7 +53,7 @@ Both use
 | [`better-auth-create-auth`](./skills/better-auth-create-auth) | `.agents/skills/create-auth-skill` |
 | [`better-auth-email-and-password`](./skills/better-auth-email-and-password) | `.agents/skills/email-and-password-best-practices` |
 
-## Mosoo-maintained (4)
+## mosoo-maintained (4)
 
 Edit these directly and do not add them to the sync manifest.
 
@@ -66,7 +66,7 @@ Adaptations:
 
 - [`no-use-effect`](./skills/no-use-effect), adapted from
   [`Factory-AI/factory-plugins`](https://github.com/Factory-AI/factory-plugins/tree/master/plugins/typescript/skills/no-use-effect)
-  to reflect Mosoo's real React/data-layer commands and allow direct effects for
+  to reflect mosoo's real React/data-layer commands and allow direct effects for
   external synchronization.
 - [`sandbox-sdk`](./skills/sandbox-sdk), adapted from
   [`cloudflare/skills`](https://github.com/cloudflare/skills/tree/main/skills/sandbox-sdk)
@@ -77,5 +77,5 @@ Adaptations:
 
 Each manifest entry is
 `<local-dir>|<owner/repo>|<ref>|<upstream-path>`. The script fetches that
-source and replaces only `skills/<local-dir>/`. A Mosoo-specific adaptation
+source and replaces only `skills/<local-dir>/`. A mosoo-specific adaptation
 must remain outside the manifest so a refresh cannot overwrite its guardrails.

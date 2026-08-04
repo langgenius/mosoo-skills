@@ -5,7 +5,7 @@
 #   scripts/sync.sh                   # refresh all 16 upstream copies
 #   scripts/sync.sh <skill-name>      # refresh one
 #
-# The four Mosoo-maintained skills (code-review-guardrails,
+# The four mosoo-maintained skills (code-review-guardrails,
 # typescript-style-guardrails, no-use-effect, and sandbox-sdk) intentionally stay
 # out of this manifest so a refresh cannot erase project-specific guardrails.
 
@@ -26,7 +26,7 @@ SOURCES=(
   "building-ai-agent-on-cloudflare|cloudflare/skills|54ca4fd800e69906355da5010c03499017ddc3b1|skills/building-ai-agent-on-cloudflare"
   "building-mcp-server-on-cloudflare|cloudflare/skills|54ca4fd800e69906355da5010c03499017ddc3b1|skills/building-mcp-server-on-cloudflare"
 
-  # Single-skill upstreams. no-use-effect is Mosoo-maintained and excluded.
+  # Single-skill upstreams. no-use-effect is mosoo-maintained and excluded.
   "playwright-cli|microsoft/playwright-cli|main|skills/playwright-cli"
   "typescript-expert|davila7/claude-code-templates|main|cli-tool/components/skills/development/typescript-expert"
   "complexity-optimizer|Kappaemme-git/codex-complexity-optimizer|main|complexity-optimizer"
