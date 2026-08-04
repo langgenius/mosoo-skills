@@ -1,6 +1,6 @@
 ---
 name: no-use-effect
-description: Avoid unnecessary React effects in Mosoo while using React useEffect directly for real external synchronization. Use when writing or reviewing React components, refactoring effect-driven derived state or event relays, handling subscriptions and browser APIs, or validating web changes with Mosoo's focused Justfile commands.
+description: Avoid unnecessary React effects in mosoo while using React useEffect directly for real external synchronization. Use when writing or reviewing React components, refactoring effect-driven derived state or event relays, handling subscriptions and browser APIs, or validating web changes with mosoo's focused Justfile commands.
 ---
 
 # Avoid Unnecessary useEffect
@@ -71,7 +71,7 @@ hook. Do not route it through render state.
 ## 3. Use The Existing Data Layer
 
 Avoid ad hoc fetch effects that recreate cancellation, caching, retry, loading,
-and stale-data behavior. Use Mosoo's generated GraphQL access and existing
+and stale-data behavior. Use mosoo's generated GraphQL access and existing
 TanStack Query patterns when they fit the boundary.
 
 Keep request parameters in the query key or mutation input. Handle
@@ -131,7 +131,7 @@ identity change.
 
 ## Verification
 
-Run from the Mosoo repository root:
+Run from the mosoo repository root:
 
 ```bash
 just tc-package @mosoo/web

@@ -1,12 +1,14 @@
 # mosoo-skills
 
-Reusable skills for Mosoo coding agents. Each skill lives under
+Reusable, project-aware coding-agent skills for mosoo. Each skill lives under
 [`skills/`](./skills) with a `SKILL.md` entry point and optional supporting
 references, scripts, or assets.
 
+[Main repository](https://github.com/langgenius/mosoo) · [Website](https://mosoo.ai)
+
 Provenance and refresh ownership are tracked in [`SOURCES.md`](./SOURCES.md).
 Of the 20 skills, 16 are unmodified public-upstream copies refreshed by
-`scripts/sync.sh`. Four are Mosoo-maintained: two originals plus the
+`scripts/sync.sh`. Four are mosoo-maintained: two originals plus the
 `no-use-effect` and `sandbox-sdk` adaptations.
 
 ## Skills
@@ -22,7 +24,7 @@ Of the 20 skills, 16 are unmodified public-upstream copies refreshed by
 | [building-mcp-server-on-cloudflare](./skills/building-mcp-server-on-cloudflare/SKILL.md) | Build remote MCP servers on Cloudflare Workers with tools and OAuth. |
 | [cloudflare](./skills/cloudflare/SKILL.md) | Cloudflare platform guidance for Workers, Pages, storage, AI, networking, security, and IaC. |
 | [cloudflare-email-service](./skills/cloudflare-email-service/SKILL.md) | Send and receive transactional emails with Cloudflare Email Service. |
-| [code-review-guardrails](./skills/code-review-guardrails/SKILL.md) | Review Mosoo changes against current project rules and architecture. |
+| [code-review-guardrails](./skills/code-review-guardrails/SKILL.md) | Review mosoo changes against current project rules and architecture. |
 | [complexity-optimizer](./skills/complexity-optimizer/SKILL.md) | Audit and improve complexity and performance without changing behavior. |
 | [durable-objects](./skills/durable-objects/SKILL.md) | Create and review Cloudflare Durable Objects. |
 | [no-use-effect](./skills/no-use-effect/SKILL.md) | Avoid unnecessary React effects while keeping real external synchronization explicit. |
@@ -58,7 +60,7 @@ scripts/sync.sh <skill-name>    # refresh one upstream copy
 ```
 
 Review `git diff -- skills/<name>/` before adopting a refresh. The four
-Mosoo-maintained skills are intentionally absent from the sync manifest so an
+mosoo-maintained skills are intentionally absent from the sync manifest so an
 upstream refresh cannot erase project-specific guardrails.
 
 ## Adding a skill
